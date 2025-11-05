@@ -1,22 +1,32 @@
+using System.Diagnostics;
 using Data_Table.Models;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace Data_Table.Controllers
 {
-    public class EmployeesController : Controller
+    public class HomeController : Controller
     {
-        private readonly AppDbContext _context;
+        private readonly ILogger<HomeController> _logger;
 
-        public EmployeesController(AppDbContext context)
+        public HomeController(ILogger<HomeController> logger)
         {
-            _context = context;
+            _logger = logger;
         }
 
-        public async Task<IActionResult> Index()
+        public IActionResult Index()
         {
-            var employees = await _context.Employees.ToListAsync();
-            return View(employees);
+            return View();
+        }
+
+        public IActionResult Privacy()
+        {
+            return View();
+        }
+
+        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error()
+        {
+            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
     }
 }

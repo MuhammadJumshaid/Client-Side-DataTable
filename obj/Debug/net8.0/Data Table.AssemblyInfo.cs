@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Data Table")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+531bd41ddda73b7404449851c45aaa34148f6347")]
 [assembly: System.Reflection.AssemblyProductAttribute("Data Table")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Data Table")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

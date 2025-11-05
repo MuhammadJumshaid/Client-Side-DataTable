@@ -169,3 +169,4 @@ C:\Users\User\source\repos\Data Table\Data Table\obj\Debug\net8.0\refint\Data Ta
 C:\Users\User\source\repos\Data Table\Data Table\obj\Debug\net8.0\Data Table.pdb
 C:\Users\User\source\repos\Data Table\Data Table\obj\Debug\net8.0\Data Table.genruntimeconfig.cache
 C:\Users\User\source\repos\Data Table\Data Table\obj\Debug\net8.0\ref\Data Table.dll
+C:\Users\User\source\repos\Data Table\Data Table\obj\Debug\net8.0\Data Table.sourcelink.json
